@@ -1,0 +1,6 @@
+numpy>=1.23
+opencv-contrib-python-headless>=4.6
+scikit-learn>=1.1
+pillow>=9.0
+matplotlib>=3.6
+pytest>=7.0

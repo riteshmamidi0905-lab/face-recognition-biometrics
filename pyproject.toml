@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "facerec"
+version = "0.1.0"
+description = "Face detection + recognition biometric pipeline — OpenCV Haar detection, Eigenfaces (PCA) and LBPH recognizers, and an open-set 'not in database' gate."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ritesh Mamidi" }]
+keywords = ["face-recognition", "biometrics", "opencv", "eigenfaces", "lbph", "computer-vision"]
+dependencies = ["numpy>=1.23", "opencv-contrib-python-headless>=4.6", "scikit-learn>=1.1", "pillow>=9.0", "matplotlib>=3.6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["facerec*"]
